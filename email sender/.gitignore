@@ -1,0 +1,24 @@
+# Sensitive files
+config.env
+credentials.json
+token.json
+sent_log.csv
+
+# Email and resume files
+emails.txt
+resume1001.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
